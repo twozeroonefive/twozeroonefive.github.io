@@ -134,7 +134,7 @@
         "TextBlocks": "The man peering at us through the crack of the door is clearly suspicious of us.\n\"Toothy Ted?\" says Wiggins, \"We asked at the Raven & Rat about who could help us with some goods. Do a deal, you know. And your name came up.\"\nHe opens the door wider, and we see a tall man in a tight-fitting waistcoat, with small fierce eyes.\n\"I don’t think you’re here for a deal,\" he says, \"What do you want?\"\n\"Well…\" Wiggins thinks for a moment. \"You see, Mr Tooth… er, Ted, we heard you were recently approached to do a deal and we’d like to find out more about it.\" Toothy Ted gives a humourless grin.\n\"Porky been chattin’ with you has he? Yeah, well, that is no real secret. A gentleman proposed a deal for some items he said hadn’t come into the country by the regular channels. But when he said how many he had, it was more than I could handle. So, I didn’t do it. Also, I didn’t like the cut of his jib — he didn’t fit in with the usual clientele at the Rat, and I don’t think he knew what he was doing. A bit green around the gills — and desperate — with no idea how to move the stuff on in bulk. I did suggest someone, as a joke, cos I couldn’t see this guy dealing with him.\"\n\"Who?\" asks Watson.\nTed glances around. \"It’ll cost ya,\" he says. Watson hands over some coins and Ted grins. \"Have you heard of Professor Moriarty?\"\nWe shake our heads, but Watson says, \"Yes.\"\n\"Well,\" Ted continues, \"Publicly he is known as a professor of mathematics, but there is a darker side to him the public do not see. I’ve heard rumours of the power he has over London. Suffice to say, I’d sooner do a deal with the devil than with Moriarty.\"\n\"And could you describe the man from the Raven & Rat,\" says Wiggins, \"and tell us what he was trying to sell?\" For a brief second, Ted glances at a green wooden box on the hall table, then he laughs. \"Do you think I just came out of Bedlam? If I tell you that no one will do business with me again.\"\n\"Professor Moriarty,\" says Watson as we walk off down the street. \"That’s the man I’ve heard Holmes mention on numerous occasions. If before Homes was not interested in this case, I think now we will have his attention.\"",
         "InitialConditionText": "",
         "RequiredLetterGlyph": null,
-        "LetterGlyphFoundHere": "F",
+        "LetterGlyphFoundHere": "Z",
         "FirstVisitationTime": null
     },
     {
@@ -247,6 +247,7 @@
         "TextBlocks": "The landlady at number 11 tells us she lets rooms to two people, Thomas Pleasant and Clyde Nestor, but neither of them is at home. \"Do you know where we might find Clyde?\" asks Wiggins, \"We’re, err, friends of his and have some news to give him.\"\n\"He works as a manager of… something at Hyde Park,\" she replies, \"something to do with plants and shrubs and the like. But I don’t think he will be there now. I had an old wardrobe I wanted rid of, and he went off with it about twenty minutes ago saying he had seen a way he could get some money for it.\" Wiggins thanks her and we take our leave.",
         "InitialConditionText": "",
         "RequiredLetterGlyph": null,
+        "LetterGlyphFoundHere": "A",
         "FirstVisitationTime": null
     },
     {
