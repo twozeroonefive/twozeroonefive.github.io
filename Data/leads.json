@@ -4,6 +4,7 @@
         "TextBlocks": "\"Monty! Monty!” shouts the young lady in a bright pink bonnet who is standing outside number 55.\n\"Monty, I insist you come out so we can talk.\"\n\"Excuse me Miss,\" says Wiggins, \"is this the residence of Montague Harbuck?”\n\"Yes, but you wouldn't know it. He's not answering the door.\"\n\"Do you know why?\"\n\"Monty! Some...” She looks us over with a puzzled expression,\n“... gentlemen are here to see you. You need to open the door.\" We see a face appear briefly at the window, then it disappears again.\n\"I told Monty that Archie is my third cousin, once removed,” the lady says, \"and we have gone riding together since we were little. But he refuses to believe it. He thinks we were up to... Oh, it's awful.\"\n“And can I ask your name Miss?\"\n“Clara Henley. Soon to be Clara Harbuck. I will not let my future husband treat me like this. Monty! Come out or I'll tell mother what you said about Uncle Horace.\"\n\"Do you know Mary Dunsworthy?\"\n\"Yes, we went to her gallery opening last night.\"\n\"And do you know about her kidnapping?\"\n“She told us about it at the time. Lady Dunsworthy had to leave money under a bridge at dawn. Poor Mary was tied to a chair. She showed us the scarf they used to blindfold her, before the police took it. Awful\" She looks at the house.\n\"What do you think he's doing?\"\n\"I don't know Miss. Do you...”\n\"Monty! Oh, he's still not coming out.\"\nShe strides away and climbs into a carriage, which speeds off down the street. We knock a few times at number 55, but no one comes to the door.",
         "InitialConditionText": "",
         "RequiredLetterGlyph": null,
+        "LetterGlyphFoundHere": null,
         "FirstVisitationTime": null
     },
     {
@@ -11,6 +12,7 @@
         "TextBlocks": "\"There was a gent who sold us dodgy toothpaste, but I don't recall his name. Try the place near Southwark Bridge, I think they'll remember him.\"",
         "InitialConditionText": "",
         "RequiredLetterGlyph": null,
+        "LetterGlyphFoundHere": null,
         "FirstVisitationTime": null
     },
     {
@@ -18,6 +20,7 @@
         "TextBlocks": "\"I am not a fan of the man myself,\" says Watson, as we enter the Societies Club. “He is a strange, languid creature, who makes a living from publishing all manner of scandal. But Holmes will not hear a bad word said about Langdale Pike, and finds him invaluable when gossip about the lives of London's upper class is required.\"\n“It's Dr Watson, says a pale, effete man reclining on a chaise longue in a bay window of the club. \"But no sign of Holmes. What brings you my way doctor, with your intriguing companions?”\n\"Hello Langdale,\" says Watson, \"I'm sure you have heard Holmes refer to the Baker Street Irregulars? Here they are. And we've come to ask about the Train family. We’re investigating the kidnapping of their governess.\"\n\"Left tied and blindfolded on a street, somewhere wasn't she?\" says Langdale. \"I must admit I rarely encounter the Trains: a fairly ordinary and highly respectable family, as far as I am aware. Not my kind of thing at all. And not particularly well-off either, unlike Lady Dunsworthy — now she had a daughter worth kidnapping. Kenneth Train's uncle is Laurence Yale, a man more to my tastes —in terms of his contribution to high society gossip, you understand. Yale is a known womaniser, and owns racehorses. The wonderful ‘Indian Boy’ has been his real showstopper, and, I may add, has made yours_ truly a bob or two in the past.\"\n\"And what about the other name you mentioned, asks Wiggins, \"The Dunsworthys?\"\n\"Yes, victims of the same gang of kidnappers I believe. Well, Lord Dunsworthy died three years ago and left his wife a fortune. Mary is their only child. Quite a delightful thing and an out-and-out socialite, always on her way to or from some party or other, though I understand her social activities have decreased since her kidnapping.\"\n\"Thank you, Mr Pike,\" says Wiggins.\nWatson gives a curt nod, and we exit the club.",
         "InitialConditionText": "",
         "RequiredLetterGlyph": null,
+        "LetterGlyphFoundHere": null,
         "FirstVisitationTime": null
     },
     {
@@ -25,6 +28,7 @@
         "TextBlocks": "We ask if we can see Miss Eliza Delane, but are told she is not currently at the theatre. We are just about to leave when we hear a high pitched American voice shout Terence, you card! You British folk are adorable.\" Looking round, we see a young lady with dark curly hair, wearing a purple dress and thick fur coat. She is laughing with a young man in a doorman's uniform, holding a flower that he has presumably just given to her. He smiles nervously and murmurs something. She laughs again, \"Well Terrence, I need to prepare for tonight. But this will have pride of place in my dressing room, you sweet thing.\nShe heads for a corridor.\n“Erm, Miss Delane?\" Wiggins shouts.\n\"Yes?\" She turns to look at us.\n“I am Henry Wiggins. We're here on behalf of Mr Sherlock Holmes, the detective. You sang at an art gallery opening last night — hosted by Miss Mary Dunsworthy. Do you know her well?\"\nWe notice Terrence staring suspiciously at Wiggins.\n\"Mary?\" replies Eliza, \"Not that well. But she has heard me sing before and as she knew I was in London she asked me to perform. Why do you want to know about her?\"\n\"I don't know if you heard, but she was kidnapped a couple of months ago. How was she last night?\"\n“She was a charming woman, which is how she has always been in the brief time I have known her. I heard of her kidnapping, from her and her friends. Two months is a long time to wait to begin investigating a crime Mr Wiggins.\" \n“Well, new evidence has come to light. Were many of Mary's friends there yesterday?\"\n“Of course. I think the guest list was exclusively her friends and close acquaintances. That's why she holds these things isn't it? So, she can show off to them all?\"\n\"I see. Thank you Miss Delane.\"\n“You're welcome. Why don't you come by and see the show tonight Mr Wiggins?\"\n\"Well, I might do that Miss Delane.\"\nWe leave the theatre under the murderous glare of Terrence.",
         "InitialConditionText": "",
         "RequiredLetterGlyph": null,
+        "LetterGlyphFoundHere": null,
         "FirstVisitationTime": null
     },
     {
@@ -32,6 +36,7 @@
         "TextBlocks": "Inspector Lestrade is a lean, ferret-like man, whom we have heard Holmes describe as \"energetic and tenacious but lacking in imagination.\"\nWhen we arrive, he is busy reading papers on his desk, and does not see us until we are practically standing over him.\n\"Oh! Good grief!\" he says, noticing our presence. \"Dr Watson. And you've brought... some children with you.\"\n\"Baker Street Irregulars, this is Inspector Lestrade,\" says Watson, \"Lestrade, these are the Irregulars, and their leader, Mr Wiggins?\n\"Very good,\" says Lestrade, \"but what are you all doing at my desk?\"\n\"We know Holmes has helped you in the past Inspector, says Wiggins. \"And erm... I'm sure you've helped him too. We thought you might be able to help us. We're looking into the kidnapping of Wendy Sturton. She thinks your investigation into the case may have... slowed a little...?\" \nLestrade guffaws.\n\"Well, she is back safe and sound is she not?\"\n\"Oh yes Inspector, replies Wiggins, \"but the kidnappers didn't get their money, and she's worried they may come back.”\nLestrade shakes his head.\n\"The thing is, Wiggins my lad, kidnapping is a specialised crime, and a difficult one to pull off. The capture and release can be relatively straightforward, but it's getting the payment that's the hard part. You need to have judged how much to ask for, and then you need a means of collection that is planned so it won't lead the police or anyone else to your door. The first time, with Mary Dunsworthy, these kidnappers got their money. Foolishly, Lady Dunsworthy did not come to us until after she paid the ransom. The second time with Wendy Sturton they weren't so lucky, and they realised they'd picked a bad target, I reckon. It will have given them a fright, and that'll be the last kidnapping they undertake. You mark my words.\"\n\"Do you have any more leads you could share with us?\" I’ve sent an officer to see if our informants know anything, but I doubt they will. Mr Murray has the notes and other items of course. Now I do have to get on with more important matters\"\n\"Thank you, Inspector, says Wiggins, doffing his cap. T’were a pleasure to meet you, and I'm sure we'll meet again.\" \nWiggins grins, but from Lestrade's expression we infer that he does not share our leader's enthusiasm.\n",
         "InitialConditionText": "",
         "RequiredLetterGlyph": null,
+        "LetterGlyphFoundHere": null,
         "FirstVisitationTime": null
     },
     {
@@ -39,6 +44,7 @@
         "TextBlocks": "\"Both on coarse parchment paper,\" Murray continues, \"Then we have two similar red scarves, though this one from the first kidnapping is cotton, and the one from the Sturton kidnapping is a mixture of cotton and silk. And we have the rope, used in each case to tie the hands of the victim behind her back. Again, there are differences: in particular, they differ in thickness. And also, look at the ends.” He holds two pieces of rope in front of us.\n\"One is more frayed than the other,” remarks Wiggins.\n\"Good eye Waggins! There could be other causes for that, but it is likely that the instrument used to cut the rope was different in each case.\"\n\"What does Inspector Lestrade think of this?\" asks Watson.\n\"He thinks a scarf is a scarf,” replies Murray, \"and a rope is a rope. And he may be right. I would be very surprised if the evidence from two crimes by the same perpetrator were ever to match precisely.”\n\"Hmmm. Anything else?\"\n\"Ah, yes, one more thing. Some bright young officer stationed at the Train's house thought to take a sample of mud from Miss Sturton's shoes when she returned after being freed. I can't remember his name, but he must have learnt something from your Mr Holmes. I know Holmes takes an interest in exactly those kinds of details, so I sent a description of the chemical composition of the soil on to him. Lestrade wasn't interested.\"\n\"How curious that it is only partly smoked,\" says Murray when we show him the cigar. \"And this looks like an expensive brand. A tobacconist would be able to tell you more\"",
         "InitialConditionText": "",
         "RequiredLetterGlyph": null,
+        "LetterGlyphFoundHere": null,
         "FirstVisitationTime": null
     },
     {
@@ -46,6 +52,7 @@
         "TextBlocks": "Constable Ponsford has an oval face and a bushy brown beard. As he answers the door, he removes the smoking stub of a cigar from his mouth and pushes it into an overflowing ashtray on a sideboard. Next to the ashtray is an open green box, full of expensive-looking cigars.\n“We are working with Sherlock Holmes and erm… Inspector Lestrade,” says Wiggins. “And would like to ask you about Miss Wendy Sturton. Do you know her?\"\n\"Yes,” Ponsford replies. I’ve only spoken to her a couple of times. My colleague, Constable Tirral, has conversed with her regularly. A report stating she’d been kidnapped went round the stations earlier this week. Why are you asking about her?\"\n\"We’re helping with the kidnapping investigation. We were told you were on shift in the Hyde Park police house on the morning of November 16th?”\n\"Well…\" Ponsford pauses and thinks. \"Yes. I was.\"\n\"And did you see Miss Sturton that day? We understand she used to walk by there most mornings.\"\n\"Did she? I erm…\" He pauses, thinking again, and then something seems to occur to him. For a brief moment his eyes widen, before his expression settles back into a stern composure. \"Sorry I don’t remember,\" he continues, \"I’m not sure I can be of much help. You must excuse me I have some paperwork to file.\"\n\"That was strange,” says Watson as we walk away. \"He was suddenly keen to be rid of us.\"",
         "InitialConditionText": "",
         "RequiredLetterGlyph": null,
+        "LetterGlyphFoundHere": null,
         "FirstVisitationTime": null
     },
     {
@@ -53,6 +60,7 @@
         "TextBlocks": "We are told that Bradford Lewin left for Paris early this morning in the company of his brother, Hubert.",
         "InitialConditionText": "",
         "RequiredLetterGlyph": null,
+        "LetterGlyphFoundHere": null,
         "FirstVisitationTime": null
     },
     {
@@ -60,6 +68,7 @@
         "TextBlocks": "A large muscular butler informs us that Sir Clarendon left one week ago on a sailing trip around the coast of Spain.",
         "InitialConditionText": "",
         "RequiredLetterGlyph": null,
+        "LetterGlyphFoundHere": null,
         "FirstVisitationTime": null
     },
     {
@@ -67,6 +76,7 @@
         "TextBlocks": "At a grand townhouse on Palace Street we are informed that Colonel Keeley died of heart failure, shortly after the marriage of his only daughter, Ruth.",
         "InitialConditionText": "",
         "RequiredLetterGlyph": null,
+        "LetterGlyphFoundHere": null,
         "FirstVisitationTime": null
     },
     {
@@ -74,6 +84,7 @@
         "TextBlocks": "Lady Rosanna Dunsworthy is a tall, grey-haired woman in her fifties who exudes a quiet elegance. She sits in the centre of a large drawing room decorated in oriental silk. She speaks in a soft, calm and precise manner, which, combined with the occasional hint of a French accent, creates a gentle hypnotic effect. Even Wiggins simply sits in silence and listens.\n\"Gerald, my manservant, tells me you are investigating these kidnappings with Mr Holmes. I must tell you that I have forbidden my daughter from discussing those frightful events any more. She not only had to describe every detail to the police but, since then, also endure incessant questioning from all her friends, for whom the whole affair seemed to hold some morbid fascination. I can recount the main details for you, and I’m afraid that will have to do.\nOn the evening of 25th August, she was heading back from a friend’s home in South London when the horses stopped pulling the carriage. It is clear now something was laid on the ground to get into their hooves. The driver alighted to investigate and was struck from behind and left unconscious. A masked man entered the carriage, overpowered her, gagged and blindfolded her. She was transferred to another carriage, though she does not recall how, and driven for some distance. She thinks she was taken outside London. She was tied to a wooden chair in a room near a fire, which was kept burning the whole time. They kept her there…\" Lady Dunsworthy takes a breath and closes her eyes, \"for a week, only letting her out of the chair twice a day for her toilet, and to be led around the room like a dog on a lead. They said very little to her, except that it would all be well in time. I had to send someone to leave money under a bridge in West London, and then they released her. She was driven back into the city, tied and blindfolded, and told to step from the carriage. This she did, called for help and was duly found. An awful ordeal. Anything I can do that may help those miscreants be captured is worthwhile, though as I have said I will not make poor Mary recount it all again. I wish you luck.” We all bow our heads and Watson whispers a deferential thank you, before Gerald shows us out.\n\"If her daughter’s anything like her,\" says Wiggins as we head off down the street, \"she must be a very popular young lady.\"\n",
         "InitialConditionText": "",
         "RequiredLetterGlyph": null,
+        "LetterGlyphFoundHere": null,
         "FirstVisitationTime": null
     },
     {
@@ -89,6 +100,7 @@
         "TextBlocks": "We walk up to the large, imposing mansions at 62 Basil Street. However, despite our best efforts to sweet-talk the butler, including one of Wiggins’ most inventive and elaborate bluffs (which involves the metropolitan police, a chimney sweep, and an escaped Llama), we are refused entry.",
         "InitialConditionText": "",
         "RequiredLetterGlyph": null,
+        "LetterGlyphFoundHere": null,
         "FirstVisitationTime": null
     },
     {
@@ -96,6 +108,7 @@
         "TextBlocks": "There is a ‘For Sale’ sign outside number 75, and the door is answered by a stocky man holding a clipboard and pen.\"Could we speak with Mrs Train?\" asks Wiggins.\"I assume you were not acquaintances of hers,\" the man replies, \"and you are evidently unaware that she has died.\"\n\"Indeed. Sorry to hear that,\" says Wiggins, removing his cap as he does so \"And who do we have the pleasure of addressing?\"\n\"Mark Baldwick. I work for her brother, who is in charge of the sales of the house.\"\n\"And can we speak to her brother?\"\n\"Unlikely. He keeps himself to himself. But you can try if you like — he lives at 62 Basil Street, SW.\"\n\"Thank you Mr Baldwick.\"",
         "InitialConditionText": "",
         "RequiredLetterGlyph": null,
+        "LetterGlyphFoundHere": null,
         "FirstVisitationTime": null
     },
     {
@@ -103,6 +116,7 @@
         "TextBlocks": "Wilma Karth is a tall thin woman in her early twenties. \"I used to work for the Trains as Governess and maid, and indeed I would regularly buy flowers from Waldenboch’s. We had to stop when we discovered one of them, I think it was the chrysanthemums, was givin’ little Duncan some wheezing and makin’ him unhappy\"\n\"What else could you tell us about the Trains?\" asks Wiggins, \"Well they were a pleasure to work for,\" Wilma replies. \"Never had any trouble. A really respectable, God-abiding family, bless their souls. I only stopped workin’ there because I was getting married — my circumstances were hanging for the better.\"\nShe smiles broadly and holds up her hand to show us a gold ring We congratulate her and thank her for her help.",
         "InitialConditionText": "",
         "RequiredLetterGlyph": null,
+        "LetterGlyphFoundHere": null,
         "FirstVisitationTime": null
     },
     {
@@ -110,6 +124,7 @@
         "TextBlocks": "The man behind the counter at Keene & Ashwell recognises Wendy Sturton from our description.\n\"She has been coming in here regularly over the past few months, so I assume someone in her household has taken ill. She comes from laudanum.\"\n\"And has she ever done anything unusual?\"\n\"A few weeks ago, she asked me how much laudanum is normal for a young child to take in case of a mild complaint. I. said one must always be cautious with laudanum as it can be habit-forming and patients find they cannot stop taking it. For a mild complaint a very small amount should be administered. As she had been purchasing a great deal I said that surely it was not all for one child. She seemed flustered and did not really respond. I wondered if she had formed something of a habit herself and was consuming much of what she bought.\"",
         "InitialConditionText": "",
         "RequiredLetterGlyph": null,
+        "LetterGlyphFoundHere": null,
         "FirstVisitationTime": null
     },
     {
@@ -117,6 +132,7 @@
         "TextBlocks": "Green park is currently more white than green, and we make our way across it through large swathes of frost and ice. It is relatively deserted, but we ask around the park for any sightings of Miss Sturton. No one we come across knows her or recognises her from our description.",
         "InitialConditionText": "",
         "RequiredLetterGlyph": null,
+        "LetterGlyphFoundHere": null,
         "FirstVisitationTime": null
     },
     {
@@ -124,6 +140,7 @@
         "TextBlocks": "As soon as we mention the Train family to the middle-aged lady behind the counter her eyes show the glimmer of recognition.\"She used to come here regularly, sometimes Mrs Train, and often her maid, Miss Karth, to buy flowers for the house. That was over a year ago.\" She pauses in thought, \"And if I remember right Mrs Train has been back, a few times in the last couple of months, buying flowers again. Chrysanthemums I think.\"\"Thank you,\" says Wiggins, that’s most helpful.\"",
         "InitialConditionText": "",
         "RequiredLetterGlyph": null,
+        "LetterGlyphFoundHere": null,
         "FirstVisitationTime": null
     },
     {
@@ -139,6 +156,7 @@
         "TextBlocks": "",
         "InitialConditionText": "",
         "RequiredLetterGlyph": null,
+        "LetterGlyphFoundHere": null,
         "FirstVisitationTime": null
     },
     {
@@ -146,6 +164,7 @@
         "TextBlocks": "We are told that Hubert Lewin left for Paris early this morning in the company of his brother Bradford.",
         "InitialConditionText": "",
         "RequiredLetterGlyph": null,
+        "LetterGlyphFoundHere": null,
         "FirstVisitationTime": null
     },
     {
@@ -153,6 +172,7 @@
         "TextBlocks": "\"For a cigar this expensive you should ask at Amber & Co. We don’t sell them here.\"\n",
         "InitialConditionText": "Do you have a circled C? If not, you do not find anything useful at Bradley’s and must go elsewhere. If you do, read on:",
         "RequiredLetterGlyph": null,
+        "LetterGlyphFoundHere": null,
         "FirstVisitationTime": null
     },
     {
@@ -160,6 +180,7 @@
         "TextBlocks": "Kenneth Train is a stocky, balding man in his early forties.\n\"The police have the note we received,\" he says. It was found on the doorstep under a rock at 5pm on 16th November, and asked me to leave £2000 under the Putney bridge at dawn. It was absurd. We called the police but I believed it must be a prank. I could not pay such a ransom. I did not tell the police this at the time, but I contacted my uncle Lawrence to enquire about funds he may have available. My uncle suggested he may be able to assist, though not for the entire sum. It any case I did not receive that reply from him until after Miss Sturton had been returned to us.\"\n\"Why do you think the kidnappers targeted your family Mr Train?\"\"Why indeed? I am the manager of a cotton factory and reasonably well-off, but I could not obtain that kind of money. Perhaps they knew I had a rich uncle.\"\n\"Was anyone seen leaving the note at the door?\"\n\"No. The police think it likely an anonymous street urchin was paid to leave it.\"\n\"Could you tell us about Miss Sturton?\"\n\"Miss Sturton has been a wonderful addition to our household. There is little that seems to shake her — indeed, she is one of the most independent women I have ever met.\"\n\"What kind of things does she do in your household\" asks Wiggins.\n\"My wife can best answer that for you, Kenneth replies. I will fetch her.\"\nA moment later he re-enters the rooms with a short woman in her mid-thirties with dark rings under her eyes, like she has not slept. Laetitia Train looks worried by our presence, and responds to our questions, but seems uncomfortable, occasionally fidgeting or scratching while she talks.\n\"Wendy cares for the children and conducts other errands as necessary: Each day, she arises early, around 6, and sees to the children — dressing, breakfast, and such. She takes her free time between 7 and 9am, when the tutor, Mr Edgar Newmarch, comes to deliver lessons. Wendy normally takes a long walk in the park I believe — how she bears the cold I do not know.\nShe comes back at 9am, helps to prepare luncheon, then does an English or a Bible lesson with the children, followed by household tasks and running errands. Then comes our evening meal and soon after she puts the children to bed.\"\n\"And was that her schedule on the day she was kidnapped?\"\n\"Yes. In the afternoon Duncan could not eat his lunch because he was feeling unwell so one of her errands was to get some laudanum from the chemist, which is when it happened. I thought the police had dealt with this Kenneth.\"\n\"They’ve not caught anyone,\" he replies. \"These fellows may find something new.\nWiggins smiles at Laetitia Train, but she simply turns and leaves the room.\n\"I don’t wish to pry into personal matters, Mr Train,\" says Wiggins, \"but Miss Sturton said your wife had been in low spirits, do you know what may be the cause?\"\n\"I think you do wish to pry into personal matters, Mr Wiggins, he replies. \"But I will make allowances because I know the goal of your enquiries is a worthy one. I will also be frank: I do not think my wife’s mood is in any way related to the affair you are investigating. She was taken ill for a time, then Duncans coughing problem began again, and then my mother died. Even excluding the kidnapping, this year has not been an easy one\"\n",
         "InitialConditionText": "",
         "RequiredLetterGlyph": null,
+        "LetterGlyphFoundHere": null,
         "FirstVisitationTime": null
     },
     {
@@ -167,6 +188,7 @@
         "TextBlocks": "An old man with a monocle and a limp answers the door, and looks us over. We ask him about the day of the kidnapping. He shakes his head, \"No, sorry. The police have already asked me and I have told them as I tell you: I saw nothing out of the ordinary on that day\"",
         "InitialConditionText": "",
         "RequiredLetterGlyph": null,
+        "LetterGlyphFoundHere": null,
         "FirstVisitationTime": null
     },
     {
@@ -174,6 +196,7 @@
         "TextBlocks": "Edgar Newmarch is a powerfully-built man in his thirties. As he speaks he puffs on a cigarette and runs his fingers through the light blonde hairs of his moustache.\n\"That day, I arrived, as usual, a little before 7am. I normally speak with Miss Sturton as she prepares to go out, dressing in her warm winter coat and a sturdy pair of boots. The first time I met her she explained her habit of taking routes through the park far from the established paths, and of course her everyday shoes would be no good for this. I was surprised at such a habit for a lady, and even more so when these walks continued as Autumn came and went. That morning, she said that Duncan was low in spirits, and asked me to keep an eye on him. She said she was taking her usual walk into Hyde Park. I have often told her to be careful walking alone in such areas, especially at this time of year when the light arrives late. It is ironic that, in the end, her encounter with danger occurred on a city street in the broad light of day.\nOnce she had left, I settled the children down to their lessons.\nDuncan was coughing and finding it difficult to concentrate.\nTwo hours later, Miss Sturton returned and I left. She was in good spirits on returning from her walk and nothing seemed amiss. I don’t believe she had any idea of what was about to befall her.\" He puts out his cigarette and looks straight at Wiggins. \"I hope you catch the villains responsible.\"",
         "InitialConditionText": "",
         "RequiredLetterGlyph": null,
+        "LetterGlyphFoundHere": null,
         "FirstVisitationTime": null
     },
     {
@@ -181,6 +204,7 @@
         "TextBlocks": "\"No, sorry, I’ve never heard of Toothy Ted.\"",
         "InitialConditionText": "Do you have a circled T? If not, you learn nothing at 93 SW and must go elsewhere. If you do, read on:",
         "RequiredLetterGlyph": "T",
+        "LetterGlyphFoundHere": null,
         "FirstVisitationTime": null
     },
     {
@@ -188,6 +212,7 @@
         "TextBlocks": "",
         "InitialConditionText": "",
         "RequiredLetterGlyph": null,
+        "LetterGlyphFoundHere": null,
         "FirstVisitationTime": null
     },
     {
@@ -195,6 +220,7 @@
         "TextBlocks": "",
         "InitialConditionText": "",
         "RequiredLetterGlyph": null,
+        "LetterGlyphFoundHere": null,
         "FirstVisitationTime": null
     },
     {
@@ -202,6 +228,7 @@
         "TextBlocks": "\"This is a very expensive cigar. We do not stock this brand, thought I imagine Amber & Co do.\"",
         "InitialConditionText": "Do you have a circled C? If not, you do not find anything useful at Simpson’s Cigar Divan and must go elsewhere.If you do, read on:",
         "RequiredLetterGlyph": null,
+        "LetterGlyphFoundHere": null,
         "FirstVisitationTime": null
     },
     {
@@ -209,6 +236,7 @@
         "TextBlocks": "\"Toothy Ted? That name rings a bell. Was he the chap who was found out to be making dentures out of… Or maybe that was Lippy Larry? Anyhow, if it is the man I’m thinking of I’m afraid I have no idea where he is now. I sometimes used to see him in shops around Southwark, trying to sell his toothpaste and mouth care products.\"",
         "InitialConditionText": "Do you have a circled T? If not, you learn nothing at 23 WC and must go elsewhere. If you do, read on:",
         "RequiredLetterGlyph": null,
+        "LetterGlyphFoundHere": null,
         "FirstVisitationTime": null
     },
     {
@@ -216,6 +244,7 @@
         "TextBlocks": "The man behind the counter at Amber & Co examines the partly-smoked cigar we found in Hyde Park. \"We do sell cigars like this,\" he says, \"but because of the very high cost sales are limited. These cigars are rare and subject to very high import tax. West Indies tobacco wrapped in banana leaf.\"\n\"Could you perhaps tell us the names of anyone who buys these cigars?\" asks Wiggins hopefully.\n\"A few people have a regular order with us, he says, glancing down at a list behind the desk. \"The names here are Sir Francis Clarendon, Oswald Mason and Stefan Kraust. But many other gentlemen purchase these from us and I’m afraid we will have no record of those transactions.\"",
         "InitialConditionText": "Do you have a circled C? If not, you do not find anything useful at Amber & Co and must go elsewhere. If you do, read on:",
         "RequiredLetterGlyph": null,
+        "LetterGlyphFoundHere": null,
         "FirstVisitationTime": null
     },
     {
@@ -223,6 +252,7 @@
         "TextBlocks": "There is no one home at number 42.",
         "InitialConditionText": "",
         "RequiredLetterGlyph": null,
+        "LetterGlyphFoundHere": null,
         "FirstVisitationTime": null
     },
     {
@@ -230,6 +260,7 @@
         "TextBlocks": "\"No the name Toothy Ted means nothing to me. Made toothpaste, did he? Well if you want good toothpaste you need to buy Jones’ Bright & White, available from all London Chemists, and I think I still have some here…\"\"Thank you, Mr Jones, but we best be on our way\"",
         "InitialConditionText": "Do you have a circled T? If not, you learn nothing at 64 WC and must go elsewhere. If you do, read on:",
         "RequiredLetterGlyph": null,
+        "LetterGlyphFoundHere": null,
         "FirstVisitationTime": null
     },
     {
@@ -237,6 +268,7 @@
         "TextBlocks": "We explain the reason for our visit, and Dr Richards confirms that he is the doctor for the Train family.\n\"I do not know if what I tell you will bear any relation to these kidnappings, but I have visited the Trains twice this year. The first time was around May or June, when Mrs Train was ill with influenza which lasted many weeks. She recovered, but soon after, in August, I was called to see Duncan who was suffering from a wheezy cough. I felt sure it was an allergic reaction caused by pollen from a rare type of chrysanthemum. I recalled that being a problem last year when the Train’s previous maid, Miss Karth, used to buy them all the time and put them around the house, until we realised the problems they were causing for Duncan. But Mr Train assured me they no longer kept any flowers in the house, and certainly not chrysanthemums. In the case of both Mrs Train and her son there was little I could do but suggest they take laudanum and rest.\"\n\"Thank you, Dr Richards,\" says Wiggins, \"you’ve been most helpful.\"",
         "InitialConditionText": "",
         "RequiredLetterGlyph": null,
+        "LetterGlyphFoundHere": null,
         "FirstVisitationTime": null
     },
     {
@@ -244,7 +276,7 @@
         "TextBlocks": "The landlady at number 11 tells us she lets rooms to two people, Thomas Pleasant and Clyde Nestor, but neither of them is at home. \"Do you know where we might find Clyde?\" asks Wiggins, \"We’re, err, friends of his and have some news to give him.\"\n\"He works as a manager of… something at Hyde Park,\" she replies, \"something to do with plants and shrubs and the like. But I don’t think he will be there now. I had an old wardrobe I wanted rid of, and he went off with it about twenty minutes ago saying he had seen a way he could get some money for it.\" Wiggins thanks her and we take our leave.",
         "InitialConditionText": "",
         "RequiredLetterGlyph": null,
-        "LetterGlyphFoundHere": "A",
+        "LetterGlyphFoundHere": "A", 
         "FirstVisitationTime": null
     },
     {
@@ -252,6 +284,7 @@
         "TextBlocks": "At Custom’s House we ask about imports destined for the Hyde Park nursery. \"Plants,\" says a slouching, bored looking man behind the counter, \"Plants and flowers.\"\n\"Indeed,\" replies Wiggins, \"and have you ever noticed anything unusual about the deliveries?\"\nHe shakes his head.\n\"Well, p’raps you could tell us if there have been any changes in what’s delivered, or how much of it?\"\nThe man sits up and flicks through some papers, then sits silent for almost five minutes. Wiggins is just about to speak again when the man suddenly says, \"Over past year — more from West Indies.\"\n\"I see. And has anything unusual ever been found when you check the deliveries?\"\n\"Royal park delivery — rarely checked.\"\n\"Okay. Thank you, sir\"",
         "InitialConditionText": "Do you have a circled J? If not, you do not find anything useful at Custom’s House and must go elsewhere. If you do, read on:",
         "RequiredLetterGlyph": null,
+        "LetterGlyphFoundHere": null,
         "FirstVisitationTime": null
     },
     {
@@ -259,6 +292,7 @@
         "TextBlocks": "Henry Ellis is a middle-aged man with a square jaw and a very short, well-kept beard. \n\"So, you work for Sherlock,\" he says, looking at us over a pair of spectacles. \"He has given me some excellent material in the past and I am always glad to assist in his inquires.\"\n\"We are investigating the kidnapping of Miss Sturton,\" says Wiggins.\n\"I wrote on both that and the Dunsworthy kidnapping,\" Ellis tells us. \"The main details in each case were that the victim was taken into a carriage against her will, held by the kidnappers — for a week in one case and a day in the other — and then they were released tied and blindfolded on a city street. The detectives in charge were not willing to release any more information to the press. If you want more than that you’ll have to go and try your luck with the officials.\"",
         "InitialConditionText": "",
         "RequiredLetterGlyph": null,
+        "LetterGlyphFoundHere": null,
         "FirstVisitationTime": null
     },
     {
@@ -266,6 +300,7 @@
         "TextBlocks": "\"I have known Jasper for some years through my medical work,\" says Watson, as we enter the morgue of St Bart’s Hospital. \"He is an excellent pathologist, and I introduced Holmes to him in ’84 when he was working on a curious case involving the murder of a Ukrainian acrobat. Since then, Sherlock has often called on Jasper when investigating any suspicious deaths.\"\nSir Jasper Meeks is a tall, thin man who appears to be in his late sixties. He has short, tidy grey hair, half-moon spectacles, and a calm, steady demeanour.\n\"John Watson,\" he says, \"A pleasure to see you. How is Mr Holmes?\"\n\"He is well Jasper, although busy. I have found it hard to keep track of his movements of late. These are the Baker Street Irregulars, Holmes’ trusted associates, and we are investigating a case on his behalf.\"\n\"Ah, well I am happy to give help to you if I can, as his representatives.\"\n\"Thank you. We are investigating the kidnapping of Wendy Sturton, and wondered if you could tell us anything about that, or about the strange deaths in Hyde Park.\"\n\"I am not aware of any corpses connected to the Sturton kidnapping or that of Mary Dunsworthy,\" Meeks replies.\n\"Sadly, there are sometimes suicides in Hyde Park. I have conducted autopsies for all such cases, and do not recall any where there was reason to doubt the individual had taken their own life. I think people in that unfortunate state of mind choose the park because it is one of the few places in London where one can be isolated and unobserved.\"\n\"Very well Jasper, thank you.\"\nJasper smiles and nods, and we doff our caps before exiting the hospital.",
         "InitialConditionText": "",
         "RequiredLetterGlyph": null,
+        "LetterGlyphFoundHere": null,
         "FirstVisitationTime": null
     },
     {
@@ -273,6 +308,7 @@
         "TextBlocks": "\"Through the bay window of number 39 we can see  a room full of paintings and canvases. Facing the window is a large canvas on an easel, which appears to be a work in progress: a portrait of a middle-aged woman with dark curly hair. We knock at the door and it is answered by a lady in her twenties with a small, almost child-like face. She is wearing an apron and has a brush in her hand.\n\"Emmeline Manton.\" asks Wiggins.\n\"I am busy. I do not want to buy, thank you.\"\n\"Were not selling, Miss. We work for Sherlock Holmes, the detective, and wanted to ask about Mary Dunsworthy.\"\n\"Are you investigating the kidnapping?\"\n\"Yes. What do you know about it?\"\n\"What Mary told us. Frightful business. She was tied to a chair. Treated like an animal. The note asked for money to be left under a bridge, and her mother did as it asked — thank God, or Mary may never have returned.\"\n\"When you say ‘us’ who do you mean?\"\n\"Mary’s friends\"\n\"Who are?\"\n*Oh, she has many. Most of them were there at the gallery opening last night. Now I need to keep working\"\n\"Thank you, Miss Manton.\"",
         "InitialConditionText": "",
         "RequiredLetterGlyph": null,
+        "LetterGlyphFoundHere": null,
         "FirstVisitationTime": null
     },
     {
@@ -280,6 +316,7 @@
         "TextBlocks": "As we approach number 45 we see a tall red-haired man doff his cap to a short lady at the door. Then she closes the door and the man climbs onto a small trap and is about to spur the horse into motion when we run in front of it. It neighs loudly and stamps a hoof.\n\"Mr Nestor?\" shouts Wiggins. The man stares at us, confused.\n\"Aye,\" he says with a thick Scottish accent. \"And who’s in the way o’ me horse, may I ask?\"\n\"We work for the detective Sherlock Holmes, and just wanted to ask you about your work at the Hyde Park nursery.\" \nNestor’s brow furrows. \"What about it?\" he asks.\n\"Well, we were curious about the deliveries in particular. Have you ever noticed anything unusual about them?\"\nNestor shakes his head.\n\"Nay lad,\" he says, \"We get plants and flowers shipped in from all corners o’ the earth, and that’s the sum of it. What did you say this is about?\"\n\"It’s related to a recent kidnapping,\" Wiggins replies. \"Who else works in the nursery?\"\n\"At present, only me.\"\n\"Just one more thing,\" says Wiggins, as the horse begins to move, \"The deliveries — who organises them?\"\n\"That’d be Mrs Allende. One thing I’ve noted is she insists on signing for the deliveries from the West Indies herself. I think those plants remind her of her late husband, as she lived out there with him for a time. Now I need to be on me way, lad.\"\n\"Thank you, Mr Nestor,\" Wiggins shouts, as the trap disappears around the corner.",
         "InitialConditionText": "Do you have a circled A? If not, you do not find anything useful at 45 EC and must go elsewhere. If you do, read on:",
         "RequiredLetterGlyph": null,
+        "LetterGlyphFoundHere": null,
         "FirstVisitationTime": null
     },
     {
@@ -295,6 +332,7 @@
         "TextBlocks": "No one appears to be home at number 56.",
         "InitialConditionText": "",
         "RequiredLetterGlyph": null,
+        "LetterGlyphFoundHere": null,
         "FirstVisitationTime": null
     },
     {
@@ -302,6 +340,7 @@
         "TextBlocks": "\"Hello friend, it is certainly good to be in the warm again,\" says Wiggins as jovially as possible to the stern-faced young gentleman behind the counter at Gould & Son Chemists.\n\"Are you suffering from some form of ailment?\" the man asks.\n\"Erm, no,\" replies Wiggins, \"I hope not. We are here to ask if you ever stocked toothpaste made by a local dentist, a gentleman by the name of ‘Ted’\n\"Or perhaps Theodore or Edward?\" suggests Watson.\n\"I think you are suffering from a cold sir and should purchase some bottles of Gould’s Remedy\" \nHe places three large bottles on the counter, with price tags that seem rather excessive for a cold medicine. Reluctantly, Wiggins gathers the money and hands it over.\n\"Thank you, sir, there was a gentleman who practiced dentistry in this area and sold toothpaste, but I believe some aspects of his practice were found to be less than respectable and he was closed down.\" He wraps our purchases in brown paper and pushes them towards us. \"His name was Edward Ivory.\"\n\"Well at least our investigation won’t be curtailed by any of us catching cold,\" says Wiggins, as we lug the bottles from the shop.",
         "InitialConditionText": "Do you have a circled T? If not, you learn nothing useful at 68 BC. If you do, read on:",
         "RequiredLetterGlyph": null,
+        "LetterGlyphFoundHere": null,
         "FirstVisitationTime": null
     },
     {
@@ -309,6 +348,7 @@
         "TextBlocks": "Mr Pinckney is a short, bespectacled man, who blinks continuously as he speaks to us in a very soft, slow manner. \"Yes, I manage the building operations in Hyde Park. Can I be of assistance?\"\n\"We work for Mr Sherlock Holmes, the detective,\" begins Wiggins, \"and were wondering what you could tell us about the buildings in the park, and particularly the old gunpowder magazine.\"\n\"That magazine hasn’t been used in more than five years,\" replies Pinckney. \"It has been empty at least as long as I have been buildings manager. The Police instigated the building of a new station in recent years, but aside from that there has not been a great deal that has occurred in relation to the park’s buildings of late.\" He pauses, thinking, his eyes still blinking rapidly.\n\"Change may come next year of course, once we have completed the survey of the park buildings which Sir Colin Pickwick ordered last month. I believe the magazine itself is due to be inspected tomorrow.\"\n\"And do you know Miss Wendy Sturton?\" Wiggins asks.\n\"No, sorry. I don’t think I can help you young gentlemen further, but I wish you luck.\" He smiles and closes the door.",
         "InitialConditionText": "Do you have a circled L? If not, you learn nothing at 70 EC and must go elsewhere. If you do, read on:",
         "RequiredLetterGlyph": null,
+        "LetterGlyphFoundHere": null,
         "FirstVisitationTime": null
     }
 ]
